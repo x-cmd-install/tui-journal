@@ -165,6 +165,17 @@
     - phanirithvij2000@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: tui-journal
+  visiblename: tui-journal
+  version: 0.18.0
+  origversion: null
+  status: newest
+  summary: Your journal app if you live in a terminal
+  maintainers:
+    - phanirithvij2000@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: tui-journal
   visiblename: tui-journal
@@ -192,17 +203,6 @@
     - MIT AND MPL-2.0
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: tui-journal
-  binname: tui-journal
-  visiblename: tui-journal
-  version: 0.18.0
-  origversion: 0.18.0-1
-  status: newest
-  summary: Write and manage journals/notes from the terminal
-  licenses:
-    - MIT
 - repo: pkgsrc_2026_2
   srcname: misc/tui-journal
   binname: tui-journal
