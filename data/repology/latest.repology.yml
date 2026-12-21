@@ -56,7 +56,7 @@
   binname: tui-journal
   visiblename: textproc/tui-journal
   version: 0.16.1
-  origversion: 0.16.1_11
+  origversion: 0.16.1_12
   status: outdated
   summary: Terminal-based application that allows you to manage your notes
   maintainers:
@@ -196,7 +196,7 @@
     - tui-journal-debugsource
   visiblename: tui-journal
   version: 0.18.0
-  origversion: 0.18.0-1.1
+  origversion: 0.18.0-1.2
   status: newest
   summary: Write and manage journals/notes from the terminal
   licenses:
